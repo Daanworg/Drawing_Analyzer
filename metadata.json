@@ -1,0 +1,5 @@
+{
+  "name": "Cognitive Schematics Forge",
+  "description": "An AI-powered tool to analyze construction schematics using a dynamic, multi-agent workflow. It deconstructs drawings, assigns specialized AI agents for analysis, and synthesizes the results into a comprehensive report.",
+  "requestFramePermissions": []
+}
